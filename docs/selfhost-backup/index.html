@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Selfhost Backup is a personal backup setup using rclone and Google Drive.">
+  <title>Selfhost Backup</title>
+  <style>
+    :root { color-scheme: light; --ink:#17202a; --muted:#52606d; --line:#dce3e8; --accent:#2457c5; --bg:#f6f8fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+    main { max-width:820px; margin:64px auto; padding:0 24px; }
+    header, section { background:#fff; border:1px solid var(--line); border-radius:16px; padding:28px; margin:0 0 18px; }
+    h1 { margin:0 0 8px; font-size:2rem; line-height:1.2; }
+    h2 { margin:0 0 10px; font-size:1.2rem; }
+    p { margin:8px 0; }
+    .muted { color:var(--muted); }
+    a { color:var(--accent); }
+    footer { padding:8px 4px; color:var(--muted); font-size:.9rem; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Selfhost Backup</h1>
+    <p class="muted">Personal backup setup · rclone · Google Drive</p>
+  </header>
+  <section>
+    <h2>About this application</h2>
+    <p>Selfhost Backup is a privately operated backup setup running on its owner's home server. It uses rclone to transfer files selected by the owner to the owner's Google Drive account.</p>
+    <p>This is not a public cloud backup service. It is not offered to the general public and does not provide accounts or services to unrelated users.</p>
+  </section>
+  <section>
+    <h2>Google account access</h2>
+    <p>When an account owner authorizes this application, rclone uses the granted Google Drive permissions to list, read, create, update, and manage files in Google Drive as required for the configured backup and restore operations.</p>
+    <p>Google OAuth credentials and tokens are used only to authenticate the configured rclone client. They are stored by the owner on infrastructure under the owner's control and are not intentionally shared with third parties.</p>
+  </section>
+  <section>
+    <h2>Contact</h2>
+    <p>For questions about this privately operated application, contact its owner through the GitHub repository.</p>
+    <p><a href="https://github.com/bigcatchkm/mcp-server-promua">Project repository</a> · <a href="./privacy.html">Privacy policy</a></p>
+  </section>
+  <footer>Personal-use project. No public sign-up is available.</footer>
+</main>
+</body>
+</html>
